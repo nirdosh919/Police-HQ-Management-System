@@ -2,6 +2,25 @@
 
 An independent demonstration of a complaint and case desk. Uses React, TypeScript, Vinext and a Cloudflare D1 binding. The dataset is fictional and dates use India Standard Time.
 
+## Start from VS Code on Windows
+
+Install Git, Node.js 24 with npm, and VS Code. Restart VS Code if you just installed any of them. For a fresh checkout, open **Terminal → New Terminal** in VS Code, choose PowerShell and run the following.
+
+```powershell
+Set-Location $HOME
+git clone --single-branch --branch feature/police-hq-crm https://github.com/nirdosh919/Police-HQ-Management-System.git PoliceHQ-CRM
+if ($LASTEXITCODE -eq 0) { code .\PoliceHQ-CRM\crm }
+```
+
+If you have this branch already, use **File → Open Folder** and select the `crm` folder containing `package.json`. If you use a ZIP, extract it first.
+
+1. In the CRM window, press **Ctrl + Shift + B** to run **Start Police HQ CRM**. You can also type `npm.cmd run local` in its PowerShell terminal.
+2. Wait for the server URL to appear. Click [the dashboard](http://127.0.0.1:5173/) or use the port printed by the terminal. Leave that terminal running.
+3. Edit `app/page.tsx` for navigation, `app/register.tsx` for lists, `app/dialogs.tsx` for forms, `app/charts.tsx` for charts, and `app/globals.css` for styling. Save with **Ctrl + S** to refresh the preview.
+4. Stop the task with **Ctrl + C** in its terminal. Use the same shortcut **Ctrl + Shift + B** next time.
+
+The first run needs internet to install packages. It prepares the local configuration and creates the initial table only if absent. The demo saves data under `.wrangler/state` on this computer, separately from the hosted demo. Keep that folder to retain changes. If you pull a new dependency lockfile, stop the server and run `npm.cmd ci` again before starting.
+
 ## Try the workflow
 
 1. Use **New Complaint** to record a request. Select a station before assigning an officer. Choose a new, existing, or anonymous contact.
@@ -26,7 +45,7 @@ npm run setup:local
 npm run dev
 ```
 
-Run `npm run setup:local` once per new database. On subsequent visits use `npm run dev` and open [the local dashboard](http://127.0.0.1:5173/). Keep the development server on loopback. In development the API uses a local preview identity. Production expects a trusted identity gateway and a D1 binding named DB. It rejects requests without an authenticated identity. No connection to the existing police administration API is needed.
+You can rerun `npm run setup:local` to check the local schema without starting the server. On subsequent visits use `npm run dev` and open [the local dashboard](http://127.0.0.1:5173/). Keep the development server on loopback. In development the API uses a local preview identity. Production expects a trusted identity gateway and a D1 binding named DB. It rejects requests without an authenticated identity. No connection to the existing police administration API is needed.
 
 ```sh
 npm run typecheck

@@ -8,10 +8,11 @@
   "scripts": {
     "dev": "vinext dev --hostname 127.0.0.1 --port 5173",
     "build": "vinext build",
-    "setup:local": "npm run build && node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute DB --local --config dist/server/wrangler.json --persist-to .wrangler/state --file drizzle/0000_outgoing_baron_zemo.sql",
+    "setup:local": "node scripts/local.mjs --setup-only",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/workflow.test.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "local": "node scripts/local.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",
