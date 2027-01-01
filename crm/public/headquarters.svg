@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="145" viewBox="0 0 240 145" fill="none" stroke="#89aee9" stroke-width=".75" stroke-linejoin="round">
+<defs>
+ <g id="arch"><path d="M0 24V6C0-1 10-1 10 6v18M2 24V7C2 2 8 2 8 7v17M2 10h6m-3 0v14"/></g>
+ <g id="column"><path d="M1 0h9v2H1zm1 2h7v2H2zm1 2L2 33H9L8 4M1 33h9v2H1zm-1 2h11v3H0zM5 5v27"/></g>
+ <g id="bay"><path d="M0 0h19v66H0zM0 5h19M0 31h19M0 34h19M0 60h19"/><use xlink:href="#arch" x="4.5" y="7"/><use xlink:href="#arch" x="4.5" y="36"/></g>
+ <g id="wing"><use xlink:href="#bay" x="1" y="56"/><use xlink:href="#bay" x="20" y="56"/><use xlink:href="#bay" x="39" y="56"/><use xlink:href="#bay" x="58" y="56"/>
+ <path d="M0 55h78M0 53h80M0 52l15-9h16l8-11 8 11h34M23 51v-5h32v5M31 45v-4q0-8 8-11 8 3 8 11v4M37 31v-4h4v4M39 27v-6M0 124h78m-78 4h78"/>
+ </g>
+</defs>
+<use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(240 0) scale(-1 1)"/>
+<path d="M120 30V5m0 1c7-4 11 5 20 0v11c-9 5-13-4-20 0M103 47v-6q17-25 34 0v6m-30-2q2-11 13-16 11 5 13 16M112 31v-5h16v5m-50 48h84v44H78zM74 68l46-27 46 27v4H74zm8-1 38-22 38 22zM75 73h90v6H75zM71 124h98v3H71zm-4 3h106v3H67zm-4 3h114v4H63z"/>
+<circle cx="120" cy="57" r="6"/><path d="M120 53v4h4"/>
+<use xlink:href="#column" x="80" y="80"/><use xlink:href="#column" x="96" y="80"/><use xlink:href="#column" x="133" y="80"/><use xlink:href="#column" x="149" y="80"/><path d="M111 123V96q0-8 9-12 9 4 9 12v27m-16 0V96q0-6 7-9 7 3 7 9v27m-7 0V87m-7 12h14m-49 20h84M0 135h240M28 139h184M61 143h118"/>
+</svg>
